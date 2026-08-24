@@ -1,0 +1,107 @@
+#box{
+    color: aliceblue;
+    background-color:blue;
+}
+
+.heading{
+    color: red;
+}
+
+/* button{
+    background-color: green;
+} */
+
+/* p{
+    text-align: left;
+} */
+ /* p{
+    text-align:right;
+} */
+ p{
+    text-align: center;
+}
+/* h1{
+    text-align: center;
+    text-decoration: blue dotted underline;
+} */
+a{
+    text-decoration: none;
+}
+h1{
+    font-weight: normal;
+}
+h3{
+font-variant: initial;}
+
+#one{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#two{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 16px;
+  text-transform: none;
+  
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    background-color: rgb(202, 235, 224);
+    border: 2px, solid, rgb(102, 102, 161);
+    width: 115px;
+    padding-left: 10px;
+    border-radius: 12px;
+    padding-right: 10px;
+    margin-top: 30px;
+}
+p{
+    font-family: 'Times New Roman';
+}
+/* #outer{
+    background-color: aquamarine;
+    width: 122px;
+     font-size: 25px;
+     border: darkcyan;
+     border-width: 5px;
+     border-style: double;
+     border-color: brown;
+     
+}
+#inner{
+    font-size: 16px;
+    background-color: aqua;
+    width: 111px;
+    border-style: dotted;
+    border-width: 2px;
+    text-align: center;
+} */
+
+#jj{ text-align: center;
+    background-color: antiquewhite;
+    height: 100px;
+    width: 100px;
+   border: 2px, solid, palevioletred;
+   border-radius: 15px;
+
+
+}
+
+#kk{ text-align: center;
+     background-color: antiquewhite;
+    height: 100px;
+    width: 100px;
+   border: 2px, solid, palevioletred;
+   border-radius: 15px;
+   /* padding-left: 20px;
+   padding-right: 20px; */
+   padding: 1px,2px,3px,4px;
+   margin-top: 50px;
+}
+
+#km{
+    background-color: rgb(61, 181, 54);
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+

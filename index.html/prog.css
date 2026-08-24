@@ -1,0 +1,20 @@
+*{
+   padding: 0;
+   margin: 0;
+   color: white;
+}
+
+#vern{
+    color: #0f1111;
+    height: 70px;
+    background-color: black;
+}
+#logo{
+    color: #d9981f;
+    margin: 20px;
+}
+#here{
+    color: black;
+    margin: 20px;
+}
+

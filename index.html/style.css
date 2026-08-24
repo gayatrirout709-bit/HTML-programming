@@ -1,0 +1,18 @@
+*{
+    color:red ;
+}
+h1{
+    color:goldenrod;
+}
+#head1{
+    color: blue;
+}
+#head2{
+color: chocolate;
+}
+.myclass{
+color: rgb(36, 72, 37);
+} 
+#text{
+    background-color: aqua;
+}
